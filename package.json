@@ -67,7 +67,7 @@
     "cz-git": "1.14.1",
     "globals": "17.15.0",
     "oxfmt": "0.82.0",
-    "oxlint": "1.97.0",
+    "oxlint": "1.98.0",
     "tailwindcss": "4.3.5",
     "tsx": "4.23.16",
     "typescript": "npm:@typescript/typescript6@6.0.2",
